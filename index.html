@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aulão de Yoga: Gratidão 2026 e Olá 2027 · 30/12 às 19h</title>
+<meta name="description" content="Aulão de yoga gratuito e ao vivo com Amanda Moraes para fechar 2026 com gratidão e começar 2027 com intenção. 30/12, às 19h, pelo Google Meet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bege:#EDE4D8;--creme:#F7F2EB;--salvia:#D7DCD0;--salvia-esc:#5F7356;--caramelo:#B8915F;--marrom:#3B2A1A;--suave:#6B5A4A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--marrom);background:var(--creme);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Lora',serif;font-style:italic;font-weight:600;line-height:1.2}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:80px 0}
+.marca{font-size:12px;letter-spacing:.28em;text-transform:uppercase;opacity:.75}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--caramelo);color:#fff;text-decoration:none;font-family:'DM Sans',sans-serif;font-weight:700;padding:18px 34px;border-radius:999px;font-size:17px;box-shadow:0 8px 24px rgba(59,42,26,.18);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:#a67f4f}
+
+#hero{background:var(--marrom);color:var(--creme);padding:48px 0 88px}
+#hero .marca{text-align:center;margin-bottom:56px}
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+.hero .gratis{display:inline-block;background:rgba(184,145,95,.2);color:#E3C9A2;border:1px solid rgba(227,201,162,.4);border-radius:999px;padding:6px 16px;font-size:14px;font-weight:700;margin-bottom:22px}
+.hero h1{font-size:clamp(34px,5vw,54px);margin-bottom:22px}
+.hero h1 em{color:#E3C9A2}
+.hero p{font-size:19px;opacity:.9;margin-bottom:28px}
+.info{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px}
+.info span{background:rgba(247,242,235,.08);border-radius:12px;padding:10px 16px;font-weight:500}
+
+.form{background:var(--creme);color:var(--marrom);border-radius:22px;padding:32px 28px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.form h2{font-size:26px;margin-bottom:6px}
+.form .aviso{font-size:14px;color:var(--suave);margin-bottom:20px}
+.form label{display:block;font-size:14px;font-weight:700;margin:14px 0 6px}
+.form input{width:100%;padding:14px 16px;border:1.5px solid #DCCFBE;border-radius:12px;font-size:16px;font-family:inherit;background:#fff}
+.form input:focus{outline:none;border-color:var(--caramelo)}
+.form .btn{width:100%;margin-top:22px}
+.form .ok,.form .erro{display:none;text-align:center;padding:12px 0}
+.form .ok h3{font-size:26px;margin-bottom:10px;color:var(--salvia-esc)}
+.form .erro{color:#9b3b2a;font-size:15px}
+.priv{font-size:12.5px;color:var(--suave);margin-top:12px;text-align:center}
+
+#aula{background:var(--bege)}
+#aula h2,#sala h2{font-size:clamp(28px,3.6vw,40px);text-align:center;margin-bottom:14px}
+.lead{text-align:center;max-width:640px;margin:0 auto 44px;color:var(--suave)}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.passo{background:var(--creme);border-radius:18px;padding:28px 24px}
+.passo .n{font-family:'Lora',serif;font-size:40px;color:var(--caramelo);line-height:1}
+.passo h3{font-size:21px;margin:10px 0 8px}
+.passo p{font-size:15.5px;color:var(--suave)}
+.prep{max-width:700px;margin:40px auto 0;text-align:center;font-family:'Lora',serif;font-style:italic;font-size:21px;color:var(--salvia-esc)}
+
+#sala{background:var(--creme)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:860px;margin:0 auto}
+.col{border-radius:18px;padding:28px}
+.col.sim{background:var(--salvia)}
+.col.nao{background:#fff;border:1px solid #E6DCCD}
+.col h3{font-size:21px;margin-bottom:14px}
+.col li{list-style:none;padding:8px 0 8px 30px;position:relative}
+.col.sim li:before{content:"✓";position:absolute;left:4px;color:var(--salvia-esc);font-weight:700}
+.col.nao li:before{content:"·";position:absolute;left:8px;color:var(--suave);font-weight:700;font-size:22px;line-height:1.1}
+.col.nao li{color:var(--suave)}
+.obs{max-width:700px;margin:28px auto 0;text-align:center;background:var(--bege);border-radius:16px;padding:18px 24px;font-size:16px}
+.minimo{max-width:700px;margin:36px auto 0;text-align:center;color:var(--suave);font-size:15.5px}
+
+#amanda{background:var(--bege)}
+.am{display:grid;grid-template-columns:4fr 7fr;gap:48px;align-items:center;max-width:900px;margin:0 auto}
+.am img{width:100%;border-radius:18px;display:block}
+.am h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:16px}
+.am p{margin-bottom:14px}
+
+#final{background:var(--marrom);color:var(--creme);text-align:center}
+#final h2{font-size:clamp(26px,3.4vw,38px);max-width:720px;margin:0 auto 14px}
+#final p{opacity:.85;margin-bottom:30px}
+footer{background:var(--marrom);color:var(--creme);text-align:center;padding:0 0 28px;font-size:13px}
+footer p{opacity:.6}
+
+@media (max-width:860px){
+  section{padding:60px 0}
+  .hero,.am,.duas{grid-template-columns:1fr}
+  .passos{grid-template-columns:1fr}
+  .am img{max-width:320px;margin:0 auto}
+}
+</style>
+</head>
+<body>
+
+<section id="hero">
+  <div class="wrap">
+    <p class="marca">Amanda Moraes | Yoga e autoconhecimento</p>
+    <div class="hero">
+      <div>
+        <span class="gratis">Aula gratuita · Vagas limitadas</span>
+        <h1>Feche 2026 com <em>gratidão</em> e comece 2027 com <em>intenção</em>.</h1>
+        <p>Um aulão de yoga ao vivo e gratuito para você agradecer tudo o que este ano te trouxe e plantar a intenção do que você quer viver no próximo.</p>
+        <div class="info">
+          <span>📅 Quarta, 30/12</span>
+          <span>🕖 19h (Brasília)</span>
+          <span>💻 Ao vivo pelo Google Meet</span>
+        </div>
+      </div>
+      <form class="form" id="inscricao">
+        <div id="campos">
+          <h2>Garanta a sua vaga</h2>
+          <p class="aviso">Você recebe o link da sala no seu e-mail assim que se inscrever.</p>
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" required autocomplete="name">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required autocomplete="email">
+          <label for="whatsapp">WhatsApp (com DDD)</label>
+          <input id="whatsapp" name="whatsapp" type="tel" required autocomplete="tel">
+          <button class="btn" type="submit" id="enviar">Quero garantir minha vaga</button>
+          <p class="priv">Seus dados serão usados para enviar as informações sobre o aulão e conteúdos da Querida Gratidão.</p>
+        </div>
+        <div class="ok" id="ok">
+          <h3>Uhul, vaga garantida! 🤍</h3>
+          <p>Enviamos o link da sala para o seu e-mail. Se não encontrar, confira a caixa de spam ou promoções.</p>
+        </div>
+        <p class="erro" id="erro">Não foi possível enviar agora. Tente novamente em instantes.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="aula">
+  <div class="wrap">
+    <h2>Como vai ser o aulão</h2>
+    <p class="lead">Uma prática para qualquer pessoa, mesmo que você nunca tenha feito yoga.</p>
+    <div class="passos">
+      <div class="passo"><div class="n">1</div><h3>Fechamento de 2026</h3><p>Um momento para olhar para tudo o que este ano te proporcionou e agradecer.</p></div>
+      <div class="passo"><div class="n">2</div><h3>Prática de yoga</h3><p>Respiração e posturas para soltar o corpo, acalmar a mente e chegar inteira no ano novo.</p></div>
+      <div class="passo"><div class="n">3</div><h3>Intenção para 2027</h3><p>Uma meditação guiada para você plantar a intenção do que quer viver no próximo ano.</p></div>
+    </div>
+    <p class="prep">Já vai se preparando: leve a sua intenção para o próximo ano e pense em tudo o que 2026 te trouxe.</p>
+  </div>
+</section>
+
+<section id="sala">
+  <div class="wrap">
+    <h2>Por que vale a pena estar dentro da sala</h2>
+    <p class="lead">O aulão também vai ser transmitido nas redes, mas a experiência completa é só para quem se inscreveu e está no Google Meet.</p>
+    <div class="duas">
+      <div class="col sim">
+        <h3>Dentro do Google Meet</h3>
+        <ul>
+          <li>Correções e orientações ao vivo</li>
+          <li>Material de apoio da aula</li>
+          <li>Um presente especial para quem ficar até o final</li>
+          <li>Uma condição exclusiva para quem quiser se tornar minha aluna ou meu aluno</li>
+        </ul>
+      </div>
+      <div class="col nao">
+        <h3>Assistindo pela transmissão</h3>
+        <ul>
+          <li>Acompanha a aula de longe</li>
+          <li>Sem correções</li>
+          <li>Sem material de apoio</li>
+          <li>Sem o presente</li>
+        </ul>
+      </div>
+    </div>
+    <p class="obs">E se você quiser só praticar, venha do mesmo jeito! 🤍 A aula é gratuita e completa para todo mundo que estiver na sala, comprando ou não. A condição exclusiva é apenas um convite para quem quiser continuar praticando comigo em 2027.</p>
+    <p class="minimo">As vagas são limitadas, e o aulão só acontece se tivermos um número mínimo de pessoas inscritas. Se você tem certeza de que vai participar, garanta a sua vaga.</p>
+  </div>
+</section>
+
+<section id="amanda">
+  <div class="wrap am">
+    <img src="amanda.jpg" alt="Amanda Moraes, professora de yoga">
+    <div>
+      <h2>Prazer, eu sou a Amanda.</h2>
+      <p>Pratico yoga desde 2015 e dou aulas desde 2020, com mais de 700 alunos no Brasil e em Portugal.</p>
+      <p>O yoga me ajudou a superar um luto, reduzir a ansiedade e as crises de pânico e me conhecer mais. Hoje, a minha missão é tornar o yoga acessível para qualquer pessoa, idade e corpo.</p>
+      <p>Vai ser uma alegria fechar este ano praticando com você. 🤍</p>
+    </div>
+  </div>
+</section>
+
+<section id="final">
+  <div class="wrap">
+    <h2>Quarta, 30/12, às 19h. Vamos juntos?</h2>
+    <p>Aula gratuita, ao vivo, com vagas limitadas.</p>
+    <a class="btn" href="#inscricao">Quero garantir minha vaga</a>
+  </div>
+</section>
+<footer><div class="wrap"><p>Querida Gratidão · Amanda Moraes · @queridagratidaoyoga</p></div></footer>
+
+<script>
+const URL_SCRIPT = 'COLE_AQUI_A_URL_DO_APPS_SCRIPT';
+document.getElementById('inscricao').addEventListener('submit', async function(e){
+  e.preventDefault();
+  const btn = document.getElementById('enviar');
+  btn.disabled = true; btn.textContent = 'Enviando...';
+  document.getElementById('erro').style.display = 'none';
+  const dados = new URLSearchParams({
+    nome: this.nome.value.trim(),
+    email: this.email.value.trim(),
+    whatsapp: this.whatsapp.value.trim()
+  });
+  if (URL_SCRIPT.indexOf('COLE_AQUI') === 0) {
+    document.getElementById('erro').style.display = 'block';
+    btn.disabled = false; btn.textContent = 'Quero garantir minha vaga';
+    return;
+  }
+  try {
+    await fetch(URL_SCRIPT, {method:'POST', mode:'no-cors', body:dados});
+    document.getElementById('campos').style.display = 'none';
+    document.getElementById('ok').style.display = 'block';
+  } catch(err) {
+    document.getElementById('erro').style.display = 'block';
+    btn.disabled = false; btn.textContent = 'Quero garantir minha vaga';
+  }
+});
+</script>
+</body>
+</html>
