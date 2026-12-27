@@ -90,6 +90,13 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
 @media(max-width:900px){.cards,.etapas{grid-template-columns:1fr 1fr}.ia,#eu .hist{grid-template-columns:1fr;gap:32px}#eu img{max-width:320px;margin:0 auto}}
 @media(max-width:520px){body{font-size:16px}section{padding:60px 0}.cards,.etapas{grid-template-columns:1fr}.marca{margin-bottom:40px}.btn{padding:17px 24px}}
 .cdof{display:inline-block;background:var(--ouro2);color:#5c4510;border-radius:99px;padding:8px 18px;font-size:15px;margin:-14px 0 30px}.cdof .cd{display:inline-flex;gap:5px;margin-left:6px;font-weight:700;font-variant-numeric:tabular-nums}.cdof .cd span{background:#fff;border-radius:6px;padding:0 6px}
+.flut{position:fixed;left:50%;bottom:18px;transform:translateX(-50%) translateY(140%);z-index:30;display:flex;align-items:center;gap:10px;background:var(--fundo);color:var(--creme);text-decoration:none;border-radius:99px;padding:10px 12px 10px 18px;box-shadow:0 10px 30px rgba(0,0,0,.28);font-size:14px;transition:transform .4s;white-space:nowrap}
+.flut.on{transform:translateX(-50%) translateY(0);animation:pula 2.4s ease-in-out infinite}
+.flut b{font-variant-numeric:tabular-nums;color:#e6cf9f}
+.flut span.ir{background:var(--ouro-esc);color:#fff;border-radius:99px;padding:6px 12px;font-weight:700}
+@keyframes pula{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-6px)}}
+.depois{text-align:center;font-size:14px;color:var(--suave);margin-top:10px;line-height:1.5}
+@media(max-width:420px){.flut{font-size:12.5px;gap:6px;padding:8px 8px 8px 14px}}
 </style>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2827962237501729');fbq('track','PageView');fbq('track','ViewContent',{content_name:'oferta-aulao'});</script>
 </head>
@@ -153,6 +160,7 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
         <li class="b"><b>Reprogr(AME-SE)</b> <s>R$ 197</s> grátis no pacote de 3 meses, até 31/12</li></ul>
       <a class="btn ck" href="#">Quero 3 meses de Yogaflix + o bônus</a>
       <p class="prazo">O preço de R$ 300 e o bônus do pacote de 3 meses valem só até 31/12, às 23h59.</p>
+      <p class="depois">Depois de 31/12, o Yogaflix continua com as inscrições abertas, mas os bônus e as condições do aulão podem não estar mais disponíveis.</p>
       <p style="text-align:center;font-size:14px;color:var(--suave);margin-top:14px;line-height:1.5">O desconto e o bônus valem só para o pacote de 3 meses.<br>Prefere começar com 1 mês, sem os bônus? <a class="mensal" href="https://pay.hotmart.com/Q69402945H?bid=1788887250699&off=xea38b8j" target="_blank" rel="noopener" style="color:var(--verde);font-weight:700">Assine por R$ 100/mês</a></p>
       <div class="garantia"><div class="selo">7<br>dias</div><p>Você tem 7 dias de garantia. Se sentir que não é para você, é só pedir o reembolso dentro desse prazo e recebe todo o seu dinheiro de volta.</p></div>
     </div>
@@ -174,7 +182,7 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
   <div class="wrap">
     <h2 class="t" style="margin-bottom:36px">Dúvidas frequentes</h2>
     <div class="faq">
-      <details><summary>Até quando vale esta oferta?</summary><p>Até 31/12, às 23h59 (horário de Brasília). A partir de 01/01, o plano de 3 meses volta ao valor normal e o Reprogr(AME-SE) deixa de vir como bônus.</p></details>
+      <details><summary>Até quando vale esta oferta?</summary><p>Até 31/12, às 23h59 (horário de Brasília). Depois disso, o Yogaflix continua com as inscrições abertas, mas o desconto do pacote de 3 meses e o Reprogr(AME-SE) de bônus podem não estar mais disponíveis.</p></details>
       <details><summary>Posso assinar só 1 mês?</summary><p>Pode. O plano mensal sai por R$ 100, mas sem o desconto do pacote e sem o Reprogr(AME-SE) de bônus. O bônus vale só para quem fecha os 3 meses até 31/12.</p></details>
       <details><summary>Como recebo o Reprogr(AME-SE)?</summary><p>Depois da compra, eu libero o seu acesso ao Reprogr(AME-SE) na Hotmart, no mesmo e-mail que você usou na compra.</p></details>
       <details><summary>E se eu não puder no horário da aula?</summary><p>Toda aula ao vivo fica gravada na sua biblioteca, para você assistir quando puder.</p></details>
@@ -191,6 +199,7 @@ body.encerrada .btn.ck{pointer-events:none;opacity:.45}
   </div>
 </section>
 
+<a class="flut" id="flut" href="#oferta">⏳ A oferta do aulão acaba em <b id="fl">--</b><span class="ir">Ver</span></a>
 <footer><p>Querida Gratidão · Amanda Moraes · @queridagratidaoyoga</p><p>O yoga e a reprogramação mental não substituem tratamento médico ou psicológico.</p></footer>
 <script>
 var CHECKOUT='LINK_CHECKOUT_YOGAFLIX_300';
@@ -200,8 +209,14 @@ document.querySelectorAll('a.ck').forEach(function(a){
  a.href=CHECKOUT+(q?(CHECKOUT.indexOf('?')>-1?'&':'?')+q:'');a.target='_blank';a.rel='noopener';
  a.addEventListener('click',function(){if(typeof fbq==='function')fbq('track','InitiateCheckout');});});
 (function(){var end=new Date('2026-12-31T23:59:59-03:00').getTime();function p(n){return('0'+n).slice(-2)}
-function t(){var d=end-Date.now();if(d<=0){document.body.classList.add('encerrada');document.getElementById('bar').innerHTML='Esta oferta do aulão foi encerrada em 31/12.';return;}
-document.getElementById('cdd').textContent=Math.floor(d/8.64e7);document.getElementById('cdh').textContent=p(Math.floor(d%8.64e7/3.6e6));document.getElementById('cdm').textContent=p(Math.floor(d%3.6e6/6e4));document.getElementById('cds').textContent=p(Math.floor(d%6e4/1e3));setTimeout(t,1000);}t();})();
+function t(){var d=end-Date.now();if(d<=0){document.body.classList.add('encerrada');var f0=document.getElementById('flut');if(f0)f0.remove();document.getElementById('bar').innerHTML='Esta oferta do aulão foi encerrada em 31/12.';return;}
+document.getElementById('cdd').textContent=Math.floor(d/8.64e7);document.getElementById('cdh').textContent=p(Math.floor(d%8.64e7/3.6e6));document.getElementById('cdm').textContent=p(Math.floor(d%3.6e6/6e4));document.getElementById('cds').textContent=p(Math.floor(d%6e4/1e3));var fl=document.getElementById('fl');if(fl)fl.textContent=Math.floor(d/8.64e7)+'d '+p(Math.floor(d%8.64e7/3.6e6))+'h '+p(Math.floor(d%3.6e6/6e4))+'m '+p(Math.floor(d%6e4/1e3))+'s';setTimeout(t,1000);}t();})();
+</script>
+<script>
+(function(){var f=document.getElementById('flut'),h=document.getElementById('hero'),o=document.getElementById('oferta');if(!f)return;var vh=false,vo=false;
+function up(){f.classList.toggle('on',!vh&&!vo&&!document.body.classList.contains('encerrada'))}
+new IntersectionObserver(function(e){vh=e[0].isIntersecting;up()}).observe(h);
+new IntersectionObserver(function(e){vo=e[0].isIntersecting;up()},{threshold:.15}).observe(o);})();
 </script>
 </body>
 </html>
