@@ -45,7 +45,7 @@ src="https://www.facebook.com/tr?id=2827962237501729&ev=PageView&noscript=1"
 <meta name="robots" content="noindex">
 </head>
 <body>
-<div class="offer-bar" id="offerBar">🎁 <b>Oferta exclusiva do aulão</b>, válida até 31/12 às 23h59 <span class="cd" id="cd"><span id="cdh">--</span>h<span id="cdm">--</span>m<span id="cds">--</span>s</span></div>
+<div class="offer-bar" id="offerBar">🎁 <b>Oferta exclusiva do aulão</b>, válida até 31/12 às 23h59 <span class="cd" id="cd"><span id="cdd">--</span>d<span id="cdh">--</span>h<span id="cdm">--</span>m<span id="cds">--</span>s</span></div>
 
 <nav class="nav">
   <div class="wrap">
@@ -409,8 +409,8 @@ function preencherOpcoesAula(){
 (function(){var end=new Date('2026-12-31T23:59:59-03:00').getTime();
 function t(){var d=end-Date.now(),bar=document.getElementById('offerBar');
 if(d<=0){bar.innerHTML='Esta oferta do aulão foi encerrada em 31/12.';return;}
-var h=Math.floor(d/3.6e6),m=Math.floor(d%3.6e6/6e4),s=Math.floor(d%6e4/1e3);
-document.getElementById('cdh').textContent=h;document.getElementById('cdm').textContent=('0'+m).slice(-2);document.getElementById('cds').textContent=('0'+s).slice(-2);setTimeout(t,1000);}
+var dd=Math.floor(d/8.64e7),h=Math.floor(d%8.64e7/3.6e6),m=Math.floor(d%3.6e6/6e4),s=Math.floor(d%6e4/1e3);
+document.getElementById('cdd').textContent=dd;document.getElementById('cdh').textContent=h;document.getElementById('cdm').textContent=('0'+m).slice(-2);document.getElementById('cds').textContent=('0'+s).slice(-2);setTimeout(t,1000);}
 t();})();
 </script>
 </body>
